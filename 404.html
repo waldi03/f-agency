@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>F-Agency</title>
+<style>body{background:#0b0a0d;color:#eee;font:18px Georgia,serif;text-align:center;padding:20vh 20px}a{color:#ffcf7a}</style>
+<p>Diese Tür gibt es nicht.</p><p><a href="/">Zur F-Agency</a></p>
+<script>
+// Manche Messenger machen aus dem # im Weihnachtslink ein %23. Dann hier zum richtigen Link weiterleiten.
+const m=/^\/(?:index\.html)?%23((?:x[0-9a-z]|gruss).*)$/i.exec(location.pathname);
+if(m)location.replace('/#'+m[1]+location.search);
+</script>
+</html>
